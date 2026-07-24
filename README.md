@@ -17,7 +17,7 @@ Python, Pandas, NumPy, Matplotlib, Jupyter Notebook
 - Removed an unnecessary index column (`Unnamed: 0`)
 - Removed 1 row with missing values across multiple columns
 - Converted `Order Date` from text to datetime format
-- Identified and removed 31 duplicate records (same `Order ID`) — ~0.18% of the dataset
+- Identified and removed 31 duplicate records (same `Order ID`) — approx. 0.18% of the dataset
 - Removed `Month` and `Hour` columns after verifying they were fully redundant with `Order Date` (derivable via `.dt.month` / `.dt.hour`)
 
 Final dataset: 17,241 rows, 8 columns.
@@ -32,15 +32,15 @@ Products were also manually grouped into 6 categories (Laptops, Phones, Monitors
 
 ### 1. Order Volume vs. Profitability (by Category)
 
-Accessories account for the largest share of orders (45.7%, 7,884 orders) but generate the lowest total revenue ($77,418) and minimal average profit per order (~$3.93). Laptops, by contrast, represent only 4.7% of orders (814 units) yet generate the highest total revenue ($1,126,896) and the highest average profit per order (~$553.76).
+Accessories account for the largest share of orders (45.7%, 7,884 orders) but generate the lowest total revenue ($77,418) and minimal average profit per order (approx. $3.93). Laptops, by contrast, represent only 4.7% of orders (814 units) yet generate the highest total revenue ($1,126,896) and the highest average profit per order (approx. $553.76).
 
 **Takeaway:** order volume alone is a misleading indicator of business value — a small, high-margin category can outperform a high-volume, low-margin one by a wide margin.
 
-![Order count vs profit by category](images/category_orders_vs_profit.png)
+![Order count vs profit by category](images/category_analysis.png)
 
 ### 2. Profit by City
 
-Average profit per order is relatively consistent across all cities (~$70-77), with no city standing out as inherently more profitable per customer. Differences in total profit between cities are driven almost entirely by order volume (market size/demand).
+Average profit per order is relatively consistent across all cities (approx. $70-77), with no city standing out as inherently more profitable per customer. Differences in total profit between cities are driven almost entirely by order volume (market size/demand).
 
 **Takeaway:** growing total profit depends more on increasing order volume in a given market than on targeting cities based on assumed customer profitability.
 
@@ -48,7 +48,7 @@ Average profit per order is relatively consistent across all cities (~$70-77), w
 
 ### 3. Frequently Bought Together
 
-Out of 17,241 total orders, 614 (~3.6%) included more than one product. Among these, the most common combinations are phones paired with their matching charger (e.g., Google Phone + USB-C Cable — 88 times, iPhone + Lightning Cable — 78 times) and phones paired with headphones.
+Out of 17,241 total orders, 614 (approx. 3.6%) included more than one product. Among these, the most common combinations are phones paired with their matching charger (e.g., Google Phone + USB-C Cable — 88 times, iPhone + Lightning Cable — 78 times) and phones paired with headphones.
 
 **Takeaway:** while multi-item orders are a small share of total sales, the pattern is consistent and logical, suggesting a genuine cross-selling opportunity — recommending a matching charger or headphones when a customer buys a phone could increase average order value.
 
