@@ -58,3 +58,13 @@ Out of 17,241 total orders, 614 (approx. 3.6%) included more than one product. A
 
 - Estimated cost/profit figures are based on an assumed margin, not actual company financials.
 - Analysis and full code available in [`analysis.ipynb`].
+
+## Time Series Exploration
+
+A secondary notebook ([`forecasting.ipynb`]) 
+explores daily and weekly sales patterns. Reliable forecasting wasn't 
+feasible, as the dataset covers only ~1 month (December 2019) — too 
+short a history to distinguish real trends from random variation. 
+The notebook instead documents this limitation and highlights a 
+preliminary (unconfirmed) day-of-week pattern, with Tuesdays showing 
+the highest average sales and Wednesdays the lowest.
