@@ -68,3 +68,11 @@ short a history to distinguish real trends from random variation.
 The notebook instead documents this limitation and highlights a 
 preliminary (unconfirmed) day-of-week pattern, with Tuesdays showing 
 the highest average sales and Wednesdays the lowest.
+
+## Note: Product Classification Considered and Rejected
+
+A product-category classification task was considered (predicting 
+category from price), but the dataset contains only 19 unique 
+products — far too few to train a meaningful ML model. This task 
+was set aside in favor of using a dataset better suited for 
+classification, in a separate project.
